@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/Simple2D.dir/main.cpp.o CMakeFiles/Simple2D.dir/src/EqProcess.cpp.o CMakeFiles/Simple2D.dir/src/EqSolve.cpp.o -o Simple2D 
