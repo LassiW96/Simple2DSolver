@@ -1,3 +1,0 @@
-/home/lasitha/MyFiles/CppProjects/LinearSysSolver/Simple2D/build/CMakeFiles/Simple2D.dir
-/home/lasitha/MyFiles/CppProjects/LinearSysSolver/Simple2D/build/CMakeFiles/edit_cache.dir
-/home/lasitha/MyFiles/CppProjects/LinearSysSolver/Simple2D/build/CMakeFiles/rebuild_cache.dir
